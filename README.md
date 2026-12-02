@@ -38,7 +38,7 @@ Total: **47,342** lines of code across **209** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,448 · **Forks**: 2,471 · **Open issues**: 1,393 · **Contributors**: 131
+- **Stars**: 35,460 · **Forks**: 2,471 · **Open issues**: 1,393 · **Contributors**: 131
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **47,342** lines of code across **209** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 8 | 3 | 5 | 4 | 64 |
-| last60d | 2026-10-02 | 3 | 14 | 4 | 13 | 6 | 80 |
-| 90d | 2026-09-02 | 6 | 17 | 4 | 25 | 6 | 147 |
-| last180d | 2026-06-04 | 17 | 37 | 4 | 36 | 13 | 263 |
-| 360d | 2025-12-06 | 24 | 60 | 4 | 88 | 13 | 464 |
-| last720d | 2024-12-11 | 32 | 88 | 6 | 170 | 18 | 736 |
+| 30d | 2026-11-02 | 3 | 8 | 3 | 6 | 4 | 64 |
+| last60d | 2026-10-03 | 3 | 14 | 4 | 13 | 6 | 80 |
+| 90d | 2026-09-03 | 6 | 17 | 4 | 26 | 6 | 147 |
+| last180d | 2026-06-05 | 17 | 37 | 4 | 37 | 13 | 263 |
+| 360d | 2025-12-07 | 24 | 60 | 4 | 88 | 13 | 464 |
+| last720d | 2024-12-12 | 32 | 88 | 6 | 170 | 18 | 734 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OCRmyPDF lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:55:29Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:28:50Z._
