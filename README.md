@@ -14,11 +14,11 @@ x install OCRmyPDF
 
 ## Code insight
 
-Total: **48,761** lines of code across **221** files in the top 5 languages.
+Total: **50,282** lines of code across **222** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 46,985 | 3,261 | 9,088 | 211 |
+| Python | 48,506 | 3,380 | 9,313 | 212 |
 | Svg | 583 | 0 | 0 | 5 |
 | Toml | 398 | 32 | 53 | 3 |
 | Bash | 326 | 20 | 49 | 1 |
@@ -32,37 +32,37 @@ Total: **48,761** lines of code across **221** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v17.15.0` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Latest**: `v17.15.1` (2026-12-06)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 35,469 · **Forks**: 2,473 · **Open issues**: 1,393 · **Contributors**: 131
+- **Stars**: 35,473 · **Forks**: 2,476 · **Open issues**: 1,394 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 224 · **Open PRs**: 6 · **Closed issues**: 1330 · **Open issues**: 63 · **Commits**: 4676
+- **Releases**: 71 · **Merged PRs**: 225 · **Open PRs**: 9 · **Closed issues**: 1330 · **Open issues**: 64 · **Commits**: 4686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 7 | 3 | 6 | 4 | 76 |
-| last60d | 2026-10-06 | 4 | 14 | 4 | 12 | 6 | 92 |
-| 90d | 2026-09-06 | 7 | 15 | 4 | 25 | 6 | 159 |
-| last180d | 2026-06-08 | 18 | 36 | 4 | 37 | 13 | 275 |
-| 360d | 2025-12-10 | 25 | 59 | 4 | 88 | 13 | 476 |
-| last720d | 2024-12-15 | 33 | 88 | 6 | 170 | 18 | 747 |
+| 30d | 2026-11-06 | 5 | 8 | 6 | 3 | 5 | 40 |
+| last60d | 2026-10-07 | 5 | 14 | 7 | 12 | 7 | 94 |
+| 90d | 2026-09-07 | 8 | 16 | 7 | 25 | 7 | 162 |
+| last180d | 2026-06-09 | 19 | 37 | 7 | 37 | 13 | 275 |
+| 360d | 2025-12-11 | 26 | 60 | 7 | 88 | 14 | 456 |
+| last720d | 2024-12-16 | 34 | 89 | 9 | 170 | 19 | 757 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ocrmypdf-17.15.0-py3-none-any.whl](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.0/ocrmypdf-17.15.0-py3-none-any.whl) | 598.9 KiB | `other` |
-| [ocrmypdf-17.15.0-py3-none-any.whl.sigstore.json](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.0/ocrmypdf-17.15.0-py3-none-any.whl.sigstore.json) | 10.8 KiB | `other` |
-| [ocrmypdf-17.15.0.tar.gz](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.0/ocrmypdf-17.15.0.tar.gz) | 7.5 MiB | `native/unknown` |
-| [ocrmypdf-17.15.0.tar.gz.sigstore.json](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.0/ocrmypdf-17.15.0.tar.gz.sigstore.json) | 10.8 KiB | `other` |
+| [ocrmypdf-17.15.1-py3-none-any.whl](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl) | 608.4 KiB | `other` |
+| [ocrmypdf-17.15.1-py3-none-any.whl.sigstore.json](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl.sigstore.json) | 10.9 KiB | `other` |
+| [ocrmypdf-17.15.1.tar.gz](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz) | 7.5 MiB | `native/unknown` |
+| [ocrmypdf-17.15.1.tar.gz.sigstore.json](https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz.sigstore.json) | 10.9 KiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for OCRmyPDF lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:26:59Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:13:20Z._
