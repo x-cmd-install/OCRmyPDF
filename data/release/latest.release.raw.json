@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 622985,
       "digest": "sha256:441ac51f8e9ae83f33ca8e33b77c0d907453841c33cf1e6d02563bbca07a18f0",
-      "download_count": 4,
+      "download_count": 33,
       "created_at": "2026-12-06T05:30:50Z",
       "updated_at": "2026-12-06T05:30:51Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11164,
       "digest": "sha256:7680eb124f1a45cac78d4d0d50303ac6156073b29bc6dd04f0d1535cf67e4da0",
-      "download_count": 2,
+      "download_count": 16,
       "created_at": "2026-12-06T05:42:17Z",
       "updated_at": "2026-12-06T05:42:17Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7837845,
       "digest": "sha256:fc3cd70ef14bd4b555cd96debb2aabebb657b0b46067f447c2165f6d0a3ebd18",
-      "download_count": 4,
+      "download_count": 42,
       "created_at": "2026-12-06T05:30:50Z",
       "updated_at": "2026-12-06T05:30:51Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11211,
       "digest": "sha256:6710ececae353de33e3a22a480d282118c06bb653c8ffac1f5a3b9171070e178",
-      "download_count": 2,
+      "download_count": 13,
       "created_at": "2026-12-06T05:42:17Z",
       "updated_at": "2026-12-06T05:42:17Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz.sigstore.json"
@@ -183,5 +183,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/tarball/v17.15.1",
   "zipball_url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/zipball/v17.15.1",
-  "body": "**Fixes**\n\n- Fixed RapidOCR reading a narrow table column of short cells, such as\n  \"1\", \"2\" and \"<5\", as vertical text. Its detector merged several rows of\n  such a column into one tall box, which RapidOCR read as one rotated line,\n  one character per row and often the wrong one: a column of \"<5\" came out\n  as \"00000\", and cells of two digits lost one. Such a box is now split into\n  its rows, and each cell is read again as upright text on its row. Text\n  that is really vertical or rotated is read as before.\n- Fixed RapidOCR losing most cells of a narrow table column whose tall box\n  it could not read at all. RapidOCR drops a box that reads as nothing, or\n  scores under its text score, before OCRmyPDF sees it; on a scanned table\n  of \"<1\" values, it dropped most of the column. OCRmyPDF now also examines\n  the tall boxes RapidOCR drops, and those it reads as a single character,\n  and splits those that lie over table rows like any other. Of such a box,\n  only the cells that read credibly upright are kept. A dropped box that\n  does not lie over table rows stays dropped.\n- Fixed the pypdfium rasterizer breaking thin strokes on 1-bit scanned pages,\n  which cost OCR many characters on typewritten and faxed tables. It smoothed\n  the page's 1-bit image while resampling it, then dithered the gray back to\n  1-bit, scattering one-pixel strokes into dots. OCRmyPDF chooses a 1-bit\n  raster only for pages whose images are all 1-bit, so there is no real gray\n  to keep: the rasterizer now samples such images without smoothing and\n  thresholds instead of dithering. A page that one scanned image fills, and\n  whose resolution differs slightly between x and y, is now rendered on the\n  scan's own pixel grid, so the OCR engine reads the scan's own pixels; when\n  the page image is rebuilt, as with `--force-ocr` or `--deskew`, it starts\n  from those pixels too. Grayscale and color pages, and the Ghostscript\n  rasterizer, are unchanged."
+  "body": "**Fixes**\n\n- Fixed RapidOCR reading a narrow table column of short cells, such as\n  \"1\", \"2\" and \"<5\", as vertical text. Its detector merged several rows of\n  such a column into one tall box, which RapidOCR read as one rotated line,\n  one character per row and often the wrong one: a column of \"<5\" came out\n  as \"00000\", and cells of two digits lost one. Such a box is now split into\n  its rows, and each cell is read again as upright text on its row. Text\n  that is really vertical or rotated is read as before.\n- Fixed RapidOCR losing most cells of a narrow table column whose tall box\n  it could not read at all. RapidOCR drops a box that reads as nothing, or\n  scores under its text score, before OCRmyPDF sees it; on a scanned table\n  of \"<1\" values, it dropped most of the column. OCRmyPDF now also examines\n  the tall boxes RapidOCR drops, and those it reads as a single character,\n  and splits those that lie over table rows like any other. Of such a box,\n  only the cells that read credibly upright are kept. A dropped box that\n  does not lie over table rows stays dropped.\n- Fixed the pypdfium rasterizer breaking thin strokes on 1-bit scanned pages,\n  which cost OCR many characters on typewritten and faxed tables. It smoothed\n  the page's 1-bit image while resampling it, then dithered the gray back to\n  1-bit, scattering one-pixel strokes into dots. OCRmyPDF chooses a 1-bit\n  raster only for pages whose images are all 1-bit, so there is no real gray\n  to keep: the rasterizer now samples such images without smoothing and\n  thresholds instead of dithering. A page that one scanned image fills, and\n  whose resolution differs slightly between x and y, is now rendered on the\n  scan's own pixel grid, so the OCR engine reads the scan's own pixels; when\n  the page image is rebuilt, as with `--force-ocr` or `--deskew`, it starts\n  from those pixels too. Grayscale and color pages, and the Ghostscript\n  rasterizer, are unchanged.",
+  "reactions": {
+    "url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/releases/470929243/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
