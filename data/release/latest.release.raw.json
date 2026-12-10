@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 622985,
       "digest": "sha256:441ac51f8e9ae83f33ca8e33b77c0d907453841c33cf1e6d02563bbca07a18f0",
-      "download_count": 45,
+      "download_count": 56,
       "created_at": "2026-12-06T05:30:50Z",
       "updated_at": "2026-12-06T05:30:51Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11164,
       "digest": "sha256:7680eb124f1a45cac78d4d0d50303ac6156073b29bc6dd04f0d1535cf67e4da0",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-06T05:42:17Z",
       "updated_at": "2026-12-06T05:42:17Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1-py3-none-any.whl.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7837845,
       "digest": "sha256:fc3cd70ef14bd4b555cd96debb2aabebb657b0b46067f447c2165f6d0a3ebd18",
-      "download_count": 71,
+      "download_count": 97,
       "created_at": "2026-12-06T05:30:50Z",
       "updated_at": "2026-12-06T05:30:51Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11211,
       "digest": "sha256:6710ececae353de33e3a22a480d282118c06bb653c8ffac1f5a3b9171070e178",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-12-06T05:42:17Z",
       "updated_at": "2026-12-06T05:42:17Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.15.1/ocrmypdf-17.15.1.tar.gz.sigstore.json"
