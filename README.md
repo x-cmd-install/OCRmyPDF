@@ -14,15 +14,15 @@ x install OCRmyPDF
 
 ## Code insight
 
-Total: **50,689** lines of code across **223** files in the top 5 languages.
+Total: **57,519** lines of code across **249** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 48,904 | 3,412 | 9,381 | 213 |
+| Python | 53,523 | 3,522 | 10,236 | 233 |
+| Json | 2,217 | 0 | 0 | 7 |
 | Svg | 583 | 0 | 0 | 5 |
 | Toml | 400 | 32 | 53 | 3 |
 | Bash | 326 | 20 | 49 | 1 |
-| Fish | 166 | 2 | 27 | 1 |
 
 ## Source
 
@@ -38,22 +38,22 @@ Total: **50,689** lines of code across **223** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,594 · **Forks**: 2,508 · **Open issues**: 1,400 · **Contributors**: 142
+- **Stars**: 35,599 · **Forks**: 2,508 · **Open issues**: 1,400 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 237 · **Open PRs**: 12 · **Closed issues**: 1332 · **Open issues**: 68 · **Commits**: 4720
+- **Releases**: 71 · **Merged PRs**: 236 · **Open PRs**: 14 · **Closed issues**: 1332 · **Open issues**: 68 · **Commits**: 4736
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 15 | 9 | 3 | 7 | 48 |
-| last60d | 2026-10-23 | 5 | 23 | 9 | 9 | 9 | 109 |
-| 90d | 2026-09-23 | 6 | 27 | 10 | 18 | 11 | 131 |
-| last180d | 2026-06-25 | 19 | 41 | 10 | 37 | 15 | 277 |
-| 360d | 2025-12-27 | 25 | 69 | 10 | 88 | 18 | 450 |
-| last720d | 2025-01-01 | 34 | 100 | 12 | 170 | 23 | 789 |
+| 30d | 2026-11-23 | 2 | 14 | 11 | 3 | 7 | 63 |
+| last60d | 2026-10-24 | 5 | 22 | 11 | 9 | 9 | 124 |
+| 90d | 2026-09-24 | 6 | 26 | 12 | 17 | 11 | 146 |
+| last180d | 2026-06-26 | 19 | 40 | 12 | 36 | 15 | 292 |
+| 360d | 2025-12-28 | 25 | 68 | 12 | 88 | 18 | 465 |
+| last720d | 2025-01-02 | 34 | 99 | 14 | 170 | 23 | 805 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OCRmyPDF lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:33:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:49:52Z._
