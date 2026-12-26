@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 672238,
       "digest": "sha256:e25ca86c09bb6658b938811757f34d8dcb1843ea41e4b88297a4a53ae4f0eb3b",
-      "download_count": 9,
+      "download_count": 19,
       "created_at": "2026-12-24T08:53:21Z",
       "updated_at": "2026-12-24T08:53:22Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.16.0/ocrmypdf-17.16.0-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7923500,
       "digest": "sha256:a9ee18f78b3a6f31888c6d003462cf6c4d0ee9174a333b9120d3bfd1c7ace3d4",
-      "download_count": 15,
+      "download_count": 27,
       "created_at": "2026-12-24T08:53:21Z",
       "updated_at": "2026-12-24T08:53:22Z",
       "browser_download_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/download/v17.16.0/ocrmypdf-17.16.0.tar.gz"
