@@ -14,11 +14,11 @@ x install OCRmyPDF
 
 ## Code insight
 
-Total: **58,926** lines of code across **248** files in the top 5 languages.
+Total: **58,949** lines of code across **248** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 54,929 | 3,581 | 10,452 | 232 |
+| Python | 54,952 | 3,584 | 10,454 | 232 |
 | Json | 2,217 | 0 | 0 | 7 |
 | Svg | 583 | 0 | 0 | 5 |
 | Toml | 400 | 34 | 53 | 3 |
@@ -33,27 +33,27 @@ Total: **58,926** lines of code across **248** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v17.16.0` (2026-12-24)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 35,624 · **Forks**: 2,533 · **Open issues**: 1,403 · **Contributors**: 156
+- **Stars**: 35,635 · **Forks**: 2,535 · **Open issues**: 1,403 · **Contributors**: 156
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 259 · **Open PRs**: 22 · **Closed issues**: 1335 · **Open issues**: 68 · **Commits**: 4809
+- **Releases**: 72 · **Merged PRs**: 259 · **Open PRs**: 25 · **Closed issues**: 1336 · **Open issues**: 67 · **Commits**: 4819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 35 | 18 | 6 | 5 | 84 |
-| last60d | 2026-10-29 | 6 | 44 | 19 | 12 | 9 | 161 |
-| 90d | 2026-09-29 | 6 | 49 | 20 | 19 | 11 | 177 |
-| last180d | 2026-07-01 | 20 | 62 | 20 | 39 | 15 | 321 |
-| 360d | 2026-01-02 | 26 | 91 | 20 | 90 | 18 | 496 |
-| last720d | 2025-01-07 | 35 | 122 | 22 | 172 | 23 | 858 |
+| 30d | 2026-11-29 | 3 | 35 | 20 | 7 | 4 | 94 |
+| last60d | 2026-10-30 | 6 | 44 | 22 | 13 | 8 | 171 |
+| 90d | 2026-09-30 | 6 | 49 | 23 | 20 | 10 | 187 |
+| last180d | 2026-07-02 | 20 | 62 | 23 | 40 | 14 | 331 |
+| 360d | 2026-01-03 | 26 | 91 | 23 | 91 | 17 | 506 |
+| last720d | 2025-01-08 | 35 | 122 | 25 | 171 | 22 | 867 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OCRmyPDF lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:57:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:36Z._
