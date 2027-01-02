@@ -1,0 +1,152 @@
+about:
+  description: "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched"
+  license: MPL-2.0
+  homepage: http://ocrmypdf.readthedocs.io/
+  head: 83a5baa
+  archived: false
+  latestVersion: "v17.16.1"
+  latestRelease: "v17.16.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:53:52Z
+timeline:
+  created: 2013-12-20
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 35666
+  watcher: 184
+  fork: 2559
+  release: 73
+  contributor: 180
+  pullRequest: 398
+  issue: 1404
+language:
+  Python: 2667584
+  Shell: 23917
+  Dockerfile: 4203
+totalBytes: 2695704
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 71
+    openPR: 10
+    closedIssue: 7
+    openIssue: 4
+    commit: 179
+  last60d:
+    since: 2026-11-03
+    release: 7
+    mergedPR: 84
+    openPR: 10
+    closedIssue: 14
+    openIssue: 7
+    commit: 259
+  last90d:
+    since: 2026-10-04
+    release: 7
+    mergedPR: 91
+    openPR: 10
+    closedIssue: 20
+    openIssue: 9
+    commit: 276
+  last180d:
+    since: 2026-07-06
+    release: 21
+    mergedPR: 104
+    openPR: 10
+    closedIssue: 42
+    openIssue: 13
+    commit: 420
+  last360d:
+    since: 2026-01-07
+    release: 27
+    mergedPR: 132
+    openPR: 10
+    closedIssue: 92
+    openIssue: 14
+    commit: 595
+  last720d:
+    since: 2025-01-12
+    release: 36
+    mergedPR: 163
+    openPR: 10
+    closedIssue: 175
+    openIssue: 19
+    commit: 1015
+total:
+  release: 73
+  mergedPR: 301
+  openPR: 10
+  closedIssue: 1344
+  openIssue: 60
+  commit: 4969
+---
+path: /home/runner/.x-repo/github.com/ocrmypdf/OCRmyPDF
+collectedAt: 2027-01-02T05:54:03Z
+loc:
+  Python:
+    code: 60035
+    comments: 3787
+    blanks: 11203
+    files: 244
+  Json:
+    code: 2217
+    comments: 0
+    blanks: 0
+    files: 7
+  Svg:
+    code: 583
+    comments: 0
+    blanks: 0
+    files: 5
+  Toml:
+    code: 403
+    comments: 34
+    blanks: 53
+    files: 3
+  Bash:
+    code: 328
+    comments: 20
+    blanks: 49
+    files: 1
+  Fish:
+    code: 168
+    comments: 2
+    blanks: 27
+    files: 1
+  ReStructuredText:
+    code: 160
+    comments: 0
+    blanks: 24
+    files: 2
+  Yaml:
+    code: 94
+    comments: 32
+    blanks: 9
+    files: 2
+  Xml:
+    code: 51
+    comments: 0
+    blanks: 12
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7822
+    blanks: 2165
+    files: 42
+  Text:
+    code: 0
+    comments: 909
+    blanks: 608
+    files: 13
+total:
+  code: 64388
+  comments: 12706
+  blanks: 14235
+  files: 321
+---
+
+---
